@@ -7,7 +7,7 @@ main ()
 {
   using ui = unsigned int;
   ifstream input ("../input/day1.txt");
-  array<ui, 1000uz> bucket;
+  array<ui, 1000uz> bucket {};
   pair<ui, ui> topOne { 0u, 0u }, topTwo { 0u, 0u }, topThree { 0u, 0u };
 
   for (ui num; input >> num;)
